@@ -74,6 +74,6 @@ class MobileShare: Plugin {
 }
 
 @_cdecl("init_plugin_mobile_share")
-func initPlugin() -> Plugin {
+public func initPlugin() -> Plugin {
     return MobileShare()
 }
