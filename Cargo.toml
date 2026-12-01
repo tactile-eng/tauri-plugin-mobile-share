@@ -1,6 +1,6 @@
 [package]
 name = "tauri-plugin-mobile-share"
-version = "0.1.3"
+version = "0.1.4"
 authors = ["Tactile Engineering, Inc."]
 edition = "2024"
 rust-version = "1.85.0"
@@ -10,6 +10,10 @@ license = "MIT OR Apache-2.0"
 keywords = ["tauri", "mobile", "ios", "share"]
 exclude = ["/examples", "/dist-js", "/guest-js", "/node_modules"]
 links = "tauri-plugin-mobile-share"
+
+#! VERY MUCH REQUIRED
+[dependencies]
+tauri = { version = "2.5.0", default-features = false }
 
 [build-dependencies]
 tauri-plugin = { version = "2.2.0", default-features = false, features = [
